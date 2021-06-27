@@ -1,4 +1,7 @@
 #!flask/bin/python
+import utils.http_session
+import utils.transport
+import utils.session
 from flask import Flask, jsonify, request
 import joblib
 import pandas as pd
